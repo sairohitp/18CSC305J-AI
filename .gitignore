@@ -8,3 +8,13 @@ vivek-lab
 viva topics.txt
 mihir-lab
 UPE_AI
+
+node_modules/
+dist/
+_site/
+.DS_Store
+__pycache__/
+*.pyc
+.idea/
+xcuserdata/
+.env

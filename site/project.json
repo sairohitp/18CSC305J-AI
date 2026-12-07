@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/18CSC305J-AI",
+  "branch": "master",
+  "title": "Artificial Intelligence Lab (18CSC305J)",
+  "description": "Python programs for the 18CSC305J AI lab: toy problems, search algorithms, constraint satisfaction and more, with a browsable index.",
+  "accent": "#d9480f",
+  "app": "https://sairohitp.github.io/18CSC305J-AI/"
+}
